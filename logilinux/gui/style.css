@@ -1,0 +1,47 @@
+/* LogiLinux: dark gaming look on top of libadwaita */
+:root {
+  --accent-bg-color: #00a6e4;
+  --accent-fg-color: #ffffff;
+  --accent-color: #3fc8ff;
+  --window-bg-color: #131417;
+  --view-bg-color: #18191d;
+  --sidebar-bg-color: #0d0e10;
+  --headerbar-bg-color: #131417;
+  --card-bg-color: #1f2126;
+  --popover-bg-color: #1f2126;
+  --dialog-bg-color: #1a1b1f;
+}
+
+.hero {
+  padding: 22px 26px;
+  border-radius: 18px;
+  background-image: linear-gradient(120deg, alpha(#00a6e4, 0.22), alpha(#7b3cff, 0.16) 60%, alpha(#000000, 0) 100%);
+  border: 1px solid alpha(#3fc8ff, 0.18);
+}
+
+.hero-icon {
+  color: #3fc8ff;
+  -gtk-icon-shadow: 0 0 18px alpha(#3fc8ff, 0.55);
+}
+
+.device-row {
+  padding: 8px 6px;
+}
+
+.device-row .device-icon {
+  color: #3fc8ff;
+}
+
+.device-row .battery-label {
+  font-size: smaller;
+  font-feature-settings: "tnum";
+}
+
+levelbar block.filled.low { background-color: #e5484d; }
+levelbar block.filled.high { background-color: #f5a524; }
+levelbar block.filled.full { background-color: #2ecc71; }
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 1px;
+}

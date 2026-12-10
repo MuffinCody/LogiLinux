@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logilinux"
+version = "0.1.0"
+description = "Configure Logitech mice, keyboards, headsets and webcams on Linux (DPI, polling rate, onboard profiles, buttons, lighting)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []  # PyGObject, GTK 4 and libadwaita come from the distribution
+
+[project.scripts]
+logilinux = "logilinux.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["logilinux*"]
+
+[tool.setuptools.package-data]
+"logilinux.gui" = ["style.css"]

@@ -1,0 +1,13 @@
+# LogiLinux: give the logged-in user access to Logitech HID devices (hidraw),
+# so device settings can be changed without root.
+# Installed to /etc/udev/rules.d/ (or /usr/lib/udev/rules.d/ by packages).
+
+ACTION=="remove", GOTO="logilinux_end"
+SUBSYSTEM!="hidraw", GOTO="logilinux_end"
+
+# USB devices and receivers (also matches devices paired to a receiver)
+ATTRS{idVendor}=="046d", TAG+="uaccess", GOTO="logilinux_end"
+# Bluetooth devices
+KERNELS=="0005:046D:*", TAG+="uaccess", GOTO="logilinux_end"
+
+LABEL="logilinux_end"

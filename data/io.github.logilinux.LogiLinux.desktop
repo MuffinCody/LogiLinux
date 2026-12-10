@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=LogiLinux
+GenericName=Logitech Device Settings
+GenericName[de]=Logitech-Geräteeinstellungen
+Comment=Configure Logitech mice, keyboards, headsets and webcams
+Comment[de]=Logitech-Mäuse, -Tastaturen, -Headsets und -Webcams einrichten
+Exec=logilinux
+Icon=io.github.logilinux.LogiLinux
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=logitech;mouse;dpi;keyboard;rgb;webcam;headset;g hub;
+StartupNotify=true

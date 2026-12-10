@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1d24"/>
+      <stop offset="1" stop-color="#0b0c10"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fc8ff"/>
+      <stop offset="1" stop-color="#7b3cff"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)"/>
+  <rect x="8.5" y="8.5" width="111" height="111" rx="25.5" fill="none" stroke="url(#glow)" stroke-opacity=".55"/>
+  <!-- mouse body -->
+  <path d="M64 26c-15.5 0-26 11.5-26 28v22c0 16.5 10.5 28 26 28s26-11.5 26-28V54c0-16.5-10.5-28-26-28z"
+        fill="none" stroke="url(#glow)" stroke-width="6"/>
+  <line x1="64" y1="29" x2="64" y2="52" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
+  <line x1="41" y1="55" x2="87" y2="55" stroke="url(#glow)" stroke-width="4" stroke-opacity=".6"/>
+  <circle cx="64" cy="82" r="7" fill="#3fc8ff"/>
+  <circle cx="64" cy="82" r="13" fill="#3fc8ff" fill-opacity=".18"/>
+</svg>

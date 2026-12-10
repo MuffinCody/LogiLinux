@@ -1,0 +1,12 @@
+[Unit]
+Description=LogiLinux - re-apply Logitech device settings on reconnect
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/logilinux daemon
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
